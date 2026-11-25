@@ -1,0 +1,7 @@
+__pycache__/
+*.egg-info/
+_tmp_home/
+_t.json
+_e.txt
+_ui.js
+_serve.log

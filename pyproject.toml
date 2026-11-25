@@ -1,0 +1,18 @@
+[project]
+name = "hikarus-map"
+version = "0.1.0"
+description = "Makinedeki tüm projeleri, belgeleri, kodu ve notları tek haritada indeksleyen; ajanların token-dostu komutla her şeyi gördüğü CLI."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["agent", "skill", "code-map", "index", "sqlite", "cli"]
+
+[project.scripts]
+hikarus-map = "hikarus_map.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["hikarus_map"]
